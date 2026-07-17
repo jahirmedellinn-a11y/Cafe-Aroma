@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+}
+
+body { 
+    margin: 0;
+    font-family: 'Poppings', sans-erif;
+    line-height: 1.6;
+    color: #303030;
+    background-image: url('../img/descarga.jpg');
+}
+a { text-decoration: none; color: inherit; }
+
+header {
+    position: fixed; top: 0; left: 0; width: 100%; background-color: #ebe6c1; display: flex;
+    align-items: center; justify-content: space-between; padding: 15px 40px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); z-index: 1000; }
+
+.logo { display: flex; align-items: center; gap: 10px; }
+.logo img { width: 110px; }
+.nav-list { display: flex; gap: 20px; }
+.nav-list a { font-weight: 500; transition: 0.3s; color:#2C1E1A }
+.nav-list a:hover, .nav-list a.active { color: #D4A373; }
+.menu-toggle { display: none; font-size: 24px; cursor: pointer; }
+
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../img/hero.jpg') no-repeat center center/cover;
+    height: 100vh; display: flex; align-items: center;
+    justify-content: center; text-align: center;
+    color: #FDFBF7; padding: 0 20px;
+}
+.hero-text h1 { font-size: 48px; margin-bottom: 10px; }
+.hero-text p { font-size: 18px; margin-bottom: 20px; }
+.btn {
+    display: inline-block; background: #D4A373; color: #2C1E1A;
+    padding: 10px 30px; border-radius: 5px; transition: 0.3s;
+}
+.btn:hover { background: #2C1E1A; }
+
+.seccion-video, .seccion-imagenes {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #fefae0; /* Color crema de fondo para combinar */
+}
+
+.seccion-video h2, .seccion-imagenes h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #2C1E1A;
+}
+
+.contenedor-video video {
+    width: 100%;
+    max-width: 800px; /* Evita que el video se haga gigantesco en monitor */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.galeria-fotos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; 
+}
+
+.galeria-fotos img {
+    width: 100%;
+    max-width: 400px; 
+    height: 300px;
+    object-fit: cover; 
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.footer {
+    background-color: #2C1E1A;
+    color: #FDFBF7;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
